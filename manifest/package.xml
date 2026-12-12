@@ -1,37 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
-    <types>
-        <members>CYN_CurrencyRateService</members>
-        <name>ApexClass</name>
-    </types>
-    <types>
-        <members>Customer_Ravi_Agent</members>
-        <name>Bot</name>
-    </types>
-    <types>
-        <members>CYN_Send_verification_Code</members>
-        <members>CYN_Verify_Customer_Code</members>
+     <types>
+        <members>CYN_Create_Contact</members>
+        <members>CYN_create_Account</members>
         <name>Flow</name>
     </types>
     <types>
-        <members>CYN_Send_verification_Code</members>
-        <members>CYN_Verify_Customer_Code</members>
-        <members>Currency_Converter</members>
+        <members>CYN_Create_Contact</members>
+        <members>CYN_create_Account</members>
         <name>GenAiFunction</name>
     </types>
     <types>
         <members>Customer_Ravi_Agent_v12</members>
         <name>GenAiPlannerBundle</name>
-    </types>
-    <types>
-        <members>Currency_Converter_Agent</members>
-                
-
-        <name>GenAiPlugin</name>
-    </types>
-    <types>
-        <members>NewExchangeRate</members>
-        <name>RemoteSiteSetting</name>
     </types>
     <version>68.0</version>
 </Package>

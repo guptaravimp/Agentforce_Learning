@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Creates a new Account record in Salesforce using the Account Name and other required information provided by the user. Use this action when the user explicitly requests to create or register a new Account. Before executing, collect and validate all required inputs. Avoid creating duplicate Accounts by checking whether an Account with the same name already exists. After successful creation, return the newly created Account ID and a confirmation message. If creation fails, return a meaningful error message.</description>
+    <developerName>CYN_create_Account</developerName>
+    <invocationTarget>CYN_create_Account</invocationTarget>
+    <invocationTargetType>flow</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <localDeveloperName>CYN_create_Account</localDeveloperName>
+    <masterLabel>CYN create Account</masterLabel>
+    <progressIndicatorMessage>creating account...</progressIndicatorMessage>
+</GenAiFunction>
