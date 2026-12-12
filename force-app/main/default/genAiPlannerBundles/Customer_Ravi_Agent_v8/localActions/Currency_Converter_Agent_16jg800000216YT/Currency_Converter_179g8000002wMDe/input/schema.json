@@ -1,0 +1,30 @@
+{
+  "required" : [ "Amount", "fromCurrency", "tocurrency" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "Amount" : {
+      "title" : "Amount",
+      "description" : "Amount to convert",
+      "multipleOf" : 1.0E-34,
+      "lightning:type" : "lightning__numberType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "fromCurrency" : {
+      "title" : "fromCurrency",
+      "description" : "Source currency code (e.g., USD)",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "tocurrency" : {
+      "title" : "tocurrency",
+      "description" : "Target currency code (e.g., INR)",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

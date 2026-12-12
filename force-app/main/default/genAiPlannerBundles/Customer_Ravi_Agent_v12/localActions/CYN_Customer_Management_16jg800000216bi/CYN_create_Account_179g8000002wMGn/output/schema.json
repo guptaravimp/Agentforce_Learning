@@ -1,0 +1,34 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "createdAccountId" : {
+      "title" : "createdAccountId",
+      "description" : "The Salesforce record ID of the newly created Account. Return this ID only when Account creation is successful. Use this ID for subsequent actions such as creating a related Contact or Case.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : false,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "returnEmail" : {
+      "title" : "returnEmail",
+      "description" : "The email address returned by the Flow after processing the Account creation request. Use this output when a subsequent action requires the email address associated with the Account creation process.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : false,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "successMessage" : {
+      "title" : "successMessage",
+      "description" : "A confirmation or error message returned by the Flow indicating the result of the Account creation operation. Display this message to the user to communicate whether the Account was successfully created or whether an error occurred.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

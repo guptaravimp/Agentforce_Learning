@@ -1,0 +1,15 @@
+{
+  "required" : [ "username" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "username" : {
+      "title" : "username",
+      "description" : "The username or registered email address of the user requesting identity verification. Use the username provided by the user. If it has not been provided, ask the user before executing this action.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

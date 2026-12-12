@@ -1,0 +1,15 @@
+{
+  "required" : [ ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "accountId" : {
+      "title" : "accountId",
+      "description" : "The Salesforce Account record ID under which the new Contact should be created. If the Account was created using the CYN create Account action, automatically use its createdAccountId output. If an existing Account is being used, obtain its valid Salesforce Account ID through an appropriate lookup action. Do not ask the user to manually provide the Salesforce record ID when it is already available in the conversation context. This input is mandatory.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

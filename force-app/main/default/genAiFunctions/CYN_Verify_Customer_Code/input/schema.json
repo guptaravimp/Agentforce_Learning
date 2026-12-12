@@ -1,0 +1,21 @@
+{
+  "required" : [ "customerCode" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "authenticationKey" : {
+      "title" : "authenticationKey",
+      "description" : "The unique authentication session key returned by the CYN Send verification Code action. Use the previously generated authentication key to identify the customer's verification session. Do not ask the customer to provide this value.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "customerCode" : {
+      "title" : "customerCode",
+      "description" : "The verification code entered by the customer. Collect this value directly from the customer's conversation. Do not use the generated verification code from the previous action as the customer input.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

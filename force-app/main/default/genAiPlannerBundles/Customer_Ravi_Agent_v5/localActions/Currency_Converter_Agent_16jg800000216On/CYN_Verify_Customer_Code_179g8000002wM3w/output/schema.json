@@ -1,0 +1,25 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "isVerified" : {
+      "title" : "isVerified",
+      "description" : "Indicates whether the customer-provided verification code is valid and the customer's identity has been successfully verified. Returns true only when verification succeeds; otherwise returns false.",
+      "lightning:type" : "lightning__booleanType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : false,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "messageAfterVerification" : {
+      "title" : "messageAfterVerification",
+      "description" : "A user-friendly message describing the verification result. Communicate this message to the customer after the verification action completes.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

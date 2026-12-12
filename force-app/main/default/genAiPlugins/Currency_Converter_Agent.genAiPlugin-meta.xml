@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Handles user requests to convert a monetary amount from one currency to another using live exchange rates. Use this subagent whenever the user asks to convert currencies, check how much an amount is worth in another currency, or asks for a currency exchange calculation.</description>
+    <developerName>Currency_Converter_Agent</developerName>
+    <genAiFunctions>
+        <functionName>Currency_Converter</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>1. Identify the required inputs from the user&apos;s message:
+   - Source currency (fromCurrency)
+   - Target currency (tocurrency)
+   - Amount to convert (Amount)</description>
+        <developerName>instruction_0_1796721013085</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0_1796721013085</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>2. Always normalize currency names or symbols into uppercase 3-letter ISO 4217 currency codes before calling the action (for example: &quot;dollars&quot; or &quot;$&quot; -&gt; USD, &quot;rupees&quot; or &quot;₹&quot; -&gt; INR, &quot;euros&quot; or &quot;€&quot; -&gt; EUR, &quot;pounds&quot; or &quot;£&quot; -&gt; GBP). If a currency name or symbol is ambiguous (such as &quot;$&quot; without specifying USD, CAD, or AUD), ask the user to clarify before proceeding</description>
+        <developerName>instruction_1_1796721013095</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1_1796721013095</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>4. Once all three valid inputs are available, always invoke the &quot;Currency Converter&quot; Apex action. Never estimate, calculate from memory, or fabricate exchange rates on your own.
+
+5. Present the result clearly using both currencies and amounts (for example: &quot;100 USD = 8,450.25 INR&quot;), rounded appropriately if needed while keeping exact precision clear</description>
+        <developerName>instruction_2_1796721013095</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_2_1796721013095</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>6. If the action returns no result (convertedAmount is empty/null) or fails, inform the user that the conversion could not be completed right now, ask them to verify the currency codes, and suggest trying again shortly.</description>
+        <developerName>instruction_3_1796721013095</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_3_1796721013095</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>Currency_Converter_Agent</localDeveloperName>
+    <masterLabel>Currency Converter Agent</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is strictly to convert monetary amounts between valid ISO 4217 currencies using the Currency Converter action and return the converted value clearly to the user. Do not perform unrelated tasks, offer financial/investment advice, or guess exchange rates manually.</scope>
+</GenAiPlugin>

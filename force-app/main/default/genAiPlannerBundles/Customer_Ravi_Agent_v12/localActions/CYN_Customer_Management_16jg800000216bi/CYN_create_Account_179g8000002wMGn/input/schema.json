@@ -1,0 +1,22 @@
+{
+  "required" : [ "accountName", "providedEmail" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "accountName" : {
+      "title" : "accountName",
+      "description" : "The name of the Account that the user wants to create in Salesforce. Always collect the Account Name from the user. This field is mandatory and must not be empty. Pass the exact name provided by the user to the Flow.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "providedEmail" : {
+      "title" : "providedEmail",
+      "description" : "The user's email address associated with the Account creation request. Collect the email address from the user and ensure it follows a valid email format. This field is mandatory. Pass the provided email address to the Flow for validation and processing.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

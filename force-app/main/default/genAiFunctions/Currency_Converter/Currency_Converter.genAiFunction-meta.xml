@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Converts currency from one currency to another currency</description>
+    <developerName>Currency_Converter</developerName>
+    <invocationTarget>CYN_CurrencyRateService</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <localDeveloperName>Currency_Converter</localDeveloperName>
+    <masterLabel>Currency Converter</masterLabel>
+</GenAiFunction>

@@ -1,0 +1,16 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "responseMessage" : {
+      "title" : "responseMessage",
+      "description" : "The response message returned by the Flow after attempting to create the Contact. It should contain a clear success or failure message. Display the message to the user. If Contact creation is successful, communicate the Contact details and associated Account. If creation fails, display the returned error message without claiming success.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}
